@@ -18,6 +18,18 @@ Muối speaks Vietnamese only. This English section is here so you know what the
 
 Muối changes a value only when you press its fix button.
 
+### Planned for version 2
+
+If version 1 gets enough support, we will open a trial of version 2. It is planned to add:
+
+- **Chat in plain Vietnamese.** Describe the problem, for example supports that are hard to remove. Muối reads your current settings and the open model, then answers.
+- **Changes settings for you**, for the whole plate or for a single object, with undo.
+- **Works in Orca:** opens files, lays parts flat, rotates, arranges the plate, slices and saves. It asks before deleting, overwriting a file or sending a print.
+- **Compares trial slices.** Muối slices several orientations and setups, then shows time, filament and unsupported areas side by side. These are estimates, not real print results.
+- **Turns a figure into a build-it-yourself kit.** Muối finds the head, arms, body and other parts, shows an exploded picture for you to approve, then cuts the model, adds pins and lays the parts out on the plate. So far this has been tried on screen only, not printed.
+
+Version 2 will need your own AI account, and what you ask will be sent to the AI company you choose. None of this is in the current download, and the list may change.
+
 ### Requirements
 
 - Windows 10 or 11, 64-bit
@@ -52,6 +64,18 @@ Muối là chú mèo nhỏ ở ngay trong cửa sổ Snapmaker Orca trên Window
 - **Không làm phiền.** Bấm vào Muối để tắt giải thích, tắt cảnh báo, cho Muối tự mở cùng Orca, hoặc thoát.
 
 Muối chỉ đổi thông số khi bạn bấm nút sửa.
+
+### Bản 2 dự kiến có gì
+
+Nếu bản 1 được mọi người ủng hộ, chúng tôi sẽ mở bản 2 cho dùng thử. Bản 2 dự kiến có thêm:
+
+- **Nhắn bằng tiếng Việt bình thường.** Kể vấn đề, ví dụ support khó gỡ. Muối đọc thông số đang đặt và mẫu đang mở rồi trả lời.
+- **Tự chỉnh thông số**, cho cả bàn hoặc riêng từng vật, và hoàn tác được.
+- **Làm việc trong Orca:** mở file, đặt vật nằm phẳng, xoay, xếp bàn, cắt lớp, lưu. Muối hỏi trước khi xóa, ghi đè file hoặc gửi in.
+- **Cắt thử để so sánh.** Muối cắt lớp thử nhiều hướng đặt và nhiều bộ thông số, rồi đưa bảng thời gian, lượng nhựa và chỗ in hụt. Đây là số ước tính, không phải kết quả in thật.
+- **Tách figure thành bộ lắp ghép.** Muối nhận ra đầu, tay, thân và các phần khác, đưa hình bung cho bạn duyệt, rồi cắt mẫu, thêm chốt và xếp lên bàn in. Hiện mới thử trên máy tính, chưa in thử.
+
+Bản 2 cần tài khoản AI của riêng bạn, và nội dung bạn hỏi sẽ được gửi tới hãng AI bạn chọn. Bản đang tải chưa có các chức năng này, và danh sách có thể thay đổi.
 
 ### Cần có
 
